@@ -3,12 +3,12 @@
 # Use 'hm lock update', 'hm lock adopt', or 'hm sync' to update
 
 version = 1
-generated_at = 2026-12-08T15:16:49.193141997-05:00
+generated_at = 2026-12-08T15:41:51.991704808-05:00
 
 [entry]
   [entry.cports]
     url = "git@github.com:CragLinux/cports.git"
     type = "git"
     requested_ref = "master"
-    resolved_sha = "2e5abbdcf957f0ab5cfecd0abf9c1c4f1bc3a851"
-    last_synced_at = 2026-12-08T15:16:49.193095986-05:00
+    resolved_sha = "4a6355b13cdc889dfe83e8886b45bda24c99dc32"
+    last_synced_at = 2026-12-08T15:41:51.991662707-05:00
