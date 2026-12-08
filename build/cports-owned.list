@@ -85,11 +85,15 @@ musl-mallocng mod
 nano mod
 ncurses mod
 nftables mod
+nghttp2 mod
+nghttp3 mod
+ngtcp2 mod
 nnn mod
 openjdk17 mod
 openjdk21 mod
 openjdk25 mod
 openssh mod
+perl mod
 python mod
 python-glad mod
 python-nftables mod
